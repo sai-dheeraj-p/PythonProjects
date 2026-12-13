@@ -121,21 +121,21 @@ else:
 def dec_to_bin(n1):
     if n1==0:
         return 0
-    rev=""
-    while n>0:
-        rev=rev+str(n%2)
-        n=n//2
-    rev=rev[::-1]
-    return rev
+    rev1=""
+    while n1>0:
+        rev1=rev1+str(n1%2)
+        n1=n1//2
+    rev1=rev1[::-1]
+    return rev1
 n=int(input("enter a number :"))
 print(dec_to_bin(n))
 #bin to dec
 def bin_to_dec(ne):
-    rev=bin(ne)[2:]
-    rev=rev[::-1]
-    return rev
-n=int(input("enter a number :"))
-print(bin_to_dec(n))
+    rev2=bin(ne)[2:]
+    rev2=rev2[::-1]
+    return rev2
+ne=int(input("enter a number :"))
+print(bin_to_dec(ne))
 #binary to decimal
 def bin_to_dec(n):
     rev=n[::-1]
