@@ -118,8 +118,8 @@ if n==m:
 else:
     print("the given string is not a palindrome")
 #decimal to binary
-def dec_to_bin(n):
-    if n==0:
+def dec_to_bin(n1):
+    if n1==0:
         return 0
     rev=""
     while n>0:
