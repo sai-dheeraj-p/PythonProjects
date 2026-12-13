@@ -80,7 +80,7 @@ m=input("enter the pattern :")
 for i in range(len(n) - len(m) + 1):
     if n[i:i+len(m)]==m:
         print(i,end=" ")
-    print("")
+print("")
 # print(a1)
 #patter searching using find()
 n=input("enter the text :")
