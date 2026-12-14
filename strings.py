@@ -129,7 +129,7 @@ def dec_to_bin(n1):
     return rev1
 n=int(input("enter a number :"))
 print(dec_to_bin(n))
-#bin to dec
+#dec to bin
 def bin_to_dec(ne):
     rev2=bin(ne)[2:]
     rev2=rev2[::-1]
