@@ -192,3 +192,17 @@ for i in ll:
     for j in i:
         print(j, end=" ")
     print()
+
+#while loop with truthy and falsy values
+value = "y"
+count = 0
+
+while value:
+    count += 1
+    print("Count : ",count)
+
+    if count == 5:
+        break
+    else:
+        value = 0
+        continue
